@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreelanceHub - Services</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-logo">Freelance<span>Hub</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-header">
+        <h1>Browse Services</h1>
+        <p>Drag a card to save or hire, or use the buttons</p>
+    </div>
+
+    <div class="container">
+        <div class="drop-area">
+            <div class="drop-box" id="dropSaved">
+                <div class="drop-icon">💾</div>
+                <p>Drop here to <strong>Save</strong></p>
+            </div>
+            <div class="drop-box" id="dropHired">
+                <div class="drop-icon">✅</div>
+                <p>Drop here to <strong>Hire</strong></p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="search" placeholder="  Search services...">
+
+            <select id="filter">
+                <option value="">All Categories</option>
+                <option value="Design">Design</option>
+                <option value="Development">Development</option>
+                <option value="Marketing">Marketing</option>
+            </select>
+
+            <select id="sort">
+                <option value="">Sort By</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+            </select>
+        </div>
+
+        <div id="services">
+            <div class="loading">Loading services...</div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-box" id="modalBox">
+        </div>
+    </div>
+
+    <footer>
+        <p>FreelanceHub &copy; 2025 — Built with Express.js + Vanilla JS</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/services.js"></script>
+</body>
+</html>

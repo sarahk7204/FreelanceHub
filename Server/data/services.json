@@ -1,0 +1,10 @@
+[
+  { "id": 1, "title": "Logo Design", "category": "Design", "price": 50, "rating": 4.5, "description": "Professional logo design with unlimited revisions. I will create a unique and modern logo for your brand.", "delivery": "3 days", "seller": "Ahmed K." },
+  { "id": 2, "title": "UI/UX Design", "category": "Design", "price": 80, "rating": 4.7, "description": "Full UI/UX design for web or mobile apps. Includes wireframes, prototypes, and final design files.", "delivery": "5 days", "seller": "Sara M." },
+  { "id": 3, "title": "Website Development", "category": "Development", "price": 200, "rating": 4.9, "description": "Full responsive website using HTML, CSS, and JavaScript. Clean code, fast loading, and mobile friendly.", "delivery": "7 days", "seller": "Ali R." },
+  { "id": 4, "title": "Mobile App Development", "category": "Development", "price": 300, "rating": 4.8, "description": "Cross-platform mobile app development using React Native. Works on both Android and iOS.", "delivery": "14 days", "seller": "Zara H." },
+  { "id": 5, "title": "SEO Optimization", "category": "Marketing", "price": 120, "rating": 4.3, "description": "Complete SEO audit and optimization for your website. Improve your Google ranking in 30 days.", "delivery": "10 days", "seller": "Omar T." },
+  { "id": 6, "title": "Social Media Marketing", "category": "Marketing", "price": 90, "rating": 4.6, "description": "Manage your Instagram, Facebook, and Twitter. Content creation, scheduling, and analytics included.", "delivery": "Ongoing", "seller": "Nadia A." },
+  { "id": 7, "title": "React App Development", "category": "Development", "price": 250, "rating": 4.7, "description": "Build a modern single-page application using React.js with clean components and state management.", "delivery": "10 days", "seller": "Bilal S." },
+  { "id": 8, "title": "Banner Design", "category": "Design", "price": 30, "rating": 4.2, "description": "Eye-catching banner designs for ads, websites, or social media. Multiple sizes available.", "delivery": "2 days", "seller": "Hina F." }
+]
